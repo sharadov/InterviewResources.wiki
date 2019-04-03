@@ -8,3 +8,7 @@ https://www.quora.com/What-are-the-most-popular-Data-engineer-interview-question
 Hacker News
 
 https://news.ycombinator.com/item?id=18244220
+
+System Design
+https://blog.interviewcamp.io/
+https://www.interviewbit.com/courses/system-design/topics/interview-questions/
